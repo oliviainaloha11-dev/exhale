@@ -29,7 +29,7 @@
   font-size: 3rem;
   font-weight: 300;
   color: var(--cream-50);
-  background: radial-gradient(circle at 35% 30%, rgba(168, 187, 211, 0.25), transparent 65%), var(--blue-700);
+  background: radial-gradient(circle at 35% 30%, rgba(179, 170, 203, 0.25), transparent 65%), var(--blue-700);
   border: 1px solid var(--line);
   box-shadow: 0 0 50px rgba(232, 196, 143, 0.12);
 }

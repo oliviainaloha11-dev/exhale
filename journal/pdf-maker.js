@@ -103,7 +103,7 @@ window.Calm = window.Calm || {};
   }
 
   // Colors (0–1 RGB): navy text, soft grey-blue details
-  const NAVY = "0.07 0.12 0.2";
+  const NAVY = "0.09 0.13 0.23";
   const MUTED = "0.4 0.45 0.52";
   const LINE = "0.75 0.8 0.86";
 

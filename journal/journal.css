@@ -95,7 +95,7 @@
 
 @media print {
   @page { margin: 2cm; }
-  body { background: #fff !important; color: #111f33 !important; animation: none; }
+  body { background: #fff !important; color: #18223a !important; animation: none; }
   body::before { display: none; }
   body > *:not(main),
   main > *:not(.print-sheet) { display: none !important; }
@@ -107,9 +107,9 @@
     line-height: 1.6;
   }
   .print-sheet .ps-brand { font-size: 8.5pt; letter-spacing: 0.12em; color: #667; margin: 0 0 18pt; }
-  .print-sheet h2 { font-size: 20pt; font-weight: 600; margin: 0 0 8pt; color: #111f33; }
+  .print-sheet h2 { font-size: 20pt; font-weight: 600; margin: 0 0 8pt; color: #18223a; }
   .print-sheet .ps-prompt { font-style: italic; color: #556; margin: 0 0 14pt; }
   .print-sheet hr { border: 0; border-top: 0.6pt solid #c0ccd8; margin: 0 0 14pt; }
-  .print-sheet .ps-body { white-space: pre-wrap; overflow-wrap: break-word; color: #111f33; }
+  .print-sheet .ps-body { white-space: pre-wrap; overflow-wrap: break-word; color: #18223a; }
   .print-sheet .ps-foot { margin-top: 24pt; font-size: 8.5pt; color: #667; }
 }

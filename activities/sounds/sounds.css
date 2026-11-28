@@ -97,7 +97,7 @@
   border-radius: 50%;
   background: var(--cream-100);
   border: 0;
-  box-shadow: 0 2px 8px rgba(5, 10, 20, 0.4);
+  box-shadow: 0 2px 8px rgba(8, 9, 22, 0.4);
 }
 .slider::-moz-range-thumb {
   width: 20px;

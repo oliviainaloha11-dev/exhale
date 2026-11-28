@@ -38,13 +38,14 @@
    updates everywhere it's used. */
 :root {
   /* Blues — backgrounds, from deepest to lightest */
-  --navy-950: #0c1626;
-  --navy-900: #111f33;
-  --navy-800: #182a43;
-  --blue-700: #24395a;
-  --blue-600: #34507a;
-  --dusty-400: #7f98b8;
-  --dusty-300: #a8bbd3;
+  --navy-950: #111a2d;
+  --navy-900: #18223a;
+  --navy-800: #283150;
+  --blue-700: #34385c;
+  --blue-600: #464a72;
+  --dusty-400: #8f8fb3;
+  --dusty-300: #b3aacb;
+  --horizon:   #5a4c66;   /* "Moonlit": soft mauve where the sky meets the bottom of the page */
 
   /* Creams — text and warm accents */
   --cream-50:  #fbf6ec;
@@ -55,7 +56,7 @@
   /* What things are FOR (use these in your CSS) */
   --text:        var(--cream-100);
   --text-muted:  rgba(244, 234, 216, 0.72);
-  --text-faint:  rgba(244, 234, 216, 0.5);
+  --text-faint:  rgba(244, 234, 216, 0.62);
   --line:        rgba(244, 234, 216, 0.14);
   --surface:     rgba(255, 255, 255, 0.04);
   --surface-hover: rgba(255, 255, 255, 0.08);
@@ -126,8 +127,8 @@ body::before {
   background:
     /* a faint warm glow near the top — the "cozy" part */
     radial-gradient(60% 45% at 50% 0%, rgba(232, 196, 143, 0.10), transparent 70%),
-    /* deep navy fading down into dusty blue */
-    linear-gradient(180deg, var(--navy-950) 0%, var(--navy-900) 45%, var(--navy-800) 80%, var(--blue-700) 130%);
+    /* "Moonlit": midnight blue fading down into a soft mauve horizon */
+    linear-gradient(180deg, var(--navy-950) 0%, var(--navy-900) 45%, var(--navy-800) 80%, var(--horizon) 130%);
 }
 
 @keyframes page-in {
@@ -329,7 +330,7 @@ main {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: var(--space-3);
-  box-shadow: 0 20px 50px rgba(5, 10, 20, 0.25);
+  box-shadow: 0 20px 50px rgba(8, 9, 22, 0.25);
 }
 
 /* Single-line text box */

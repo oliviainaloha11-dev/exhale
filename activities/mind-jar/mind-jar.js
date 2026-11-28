@@ -241,7 +241,7 @@
 
     // Soft shadow under the jar
     ctx.save();
-    ctx.fillStyle = "rgba(5, 10, 20, 0.35)";
+    ctx.fillStyle = "rgba(8, 9, 22, 0.35)";
     ctx.beginPath();
     ctx.ellipse(CX, JAR.bottom + 10, JAR.bodyHalf * 0.9, 7, 0, 0, Math.PI * 2);
     ctx.fill();
@@ -249,9 +249,9 @@
 
     // Glass body (a very faint blue tint)
     const glass = ctx.createLinearGradient(CX - JAR.bodyHalf, 0, CX + JAR.bodyHalf, 0);
-    glass.addColorStop(0, "rgba(168, 187, 211, 0.10)");
-    glass.addColorStop(0.5, "rgba(168, 187, 211, 0.04)");
-    glass.addColorStop(1, "rgba(168, 187, 211, 0.12)");
+    glass.addColorStop(0, "rgba(179, 170, 203, 0.10)");
+    glass.addColorStop(0.5, "rgba(179, 170, 203, 0.04)");
+    glass.addColorStop(1, "rgba(179, 170, 203, 0.12)");
     jarPath();
     ctx.fillStyle = glass;
     ctx.fill();
@@ -294,7 +294,7 @@
     ctx.translate(s.x, s.y);
     ctx.rotate(s.angle);
 
-    ctx.shadowColor = "rgba(5, 10, 20, 0.35)";
+    ctx.shadowColor = "rgba(8, 9, 22, 0.35)";
     ctx.shadowBlur = 4;
     ctx.shadowOffsetY = 1.5;
     ctx.fillStyle = s.color;
@@ -303,9 +303,9 @@
     ctx.shadowColor = "transparent";
 
     // The fold: one half slightly darker + a crease line
-    ctx.fillStyle = "rgba(17, 31, 51, 0.07)";
+    ctx.fillStyle = "rgba(24, 34, 58, 0.07)";
     ctx.fillRect(0, -s.h / 2, s.w / 2, s.h);
-    ctx.strokeStyle = "rgba(17, 31, 51, 0.18)";
+    ctx.strokeStyle = "rgba(24, 34, 58, 0.18)";
     ctx.lineWidth = 0.8;
     ctx.beginPath();
     ctx.moveTo(0, -s.h / 2 + 1);

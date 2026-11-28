@@ -158,3 +158,18 @@ All tests ran in headless Chrome with an automated test script. I took screensho
   - Install it on your Android phone.
   - Submit `sitemap.xml` in Google Search Console (README, Step 6).
   - Turn on 2FA for Porkbun and GitHub.
+
+## 🌙 "Moonlit" color update (2026-11-28)
+_Track: project development_
+- **Why:** friends said the navy felt too "corporate." The student compared 4 options and picked **Moonlit**: midnight blue at the top, fading to a soft mauve at the bottom.
+- **Colors changed:**
+  - In `css/base.css`, the token *values* were changed, so the names (`--navy-900` etc.) stay the same.
+  - A new `--horizon` token (`#5a4c66`) holds the mauve at the bottom of the gradient.
+  - Hard-coded blues in the mind jar, grounding, body scan, sounds, the journal print view, and the PDF text color were matched.
+  - The `theme-color` on all 13 pages, the manifest and the favicon were updated.
+- **Images:** all app icons (192, 512, maskable, Apple) and `og-image.png` were remade in Moonlit.
+- **Readability:** the faint text was brightened from 50% to 62% so it passes the WCAG AA contrast standard against the lighter mauve bottom. It reads better than before.
+- **App:** `sw.js` VERSION was bumped to `exhale-v3`, so installed apps pick up the new colors.
+- **Tested:**
+  - All 13 pages at 360px and 1280px: 0 errors and no sideways scroll.
+  - Screenshots were checked for the home page, the mind jar and the phone view.

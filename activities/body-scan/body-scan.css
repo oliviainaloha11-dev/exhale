@@ -55,7 +55,7 @@
   overflow: visible;
 }
 .scan-figure [data-area] {
-  fill: rgba(52, 80, 122, 0.45);
+  fill: rgba(70, 74, 114, 0.45);
   stroke: rgba(244, 234, 216, 0.28);
   stroke-width: 1.2;
   transition: fill 1.6s var(--ease), stroke 1.6s var(--ease), filter 1.6s var(--ease);
