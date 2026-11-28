@@ -17,7 +17,7 @@
    and change VERSION (e.g. "exhale-v2") so phones re-save.
    ========================================================= */
 
-const VERSION = "exhale-v3";
+const VERSION = "exhale-v4";
 
 // Every file the site needs, relative to this file
 const FILES = [
@@ -74,7 +74,9 @@ const FILES = [
 self.addEventListener("install", function (event) {
   event.waitUntil(
     caches.open(VERSION)
-      .then(function (cache) { return cache.addAll(FILES); })
+      .then(function (cache) { // cache: "reload" = download fresh, never reuse an older copy
+        return cache.addAll(FILES.map(function (f) { return new Request(f, { cache: "reload" }); }));
+      })
       .then(function () { return self.skipWaiting(); })
   );
 });
@@ -102,8 +104,15 @@ self.addEventListener("fetch", function (event) {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
+  // cache: "no-cache" = always ask the server "is there a newer version?"
+  // (a quick check). Without it, phones could show old files for up to
+  // 10 minutes after an update, because GitHub allows that.
+  const fresh = request.mode === "navigate"
+    ? new Request(request.url, { cache: "no-cache", credentials: request.credentials })
+    : new Request(request, { cache: "no-cache" });
+
   event.respondWith(
-    fetch(request)
+    fetch(fresh)
       .then(function (response) {
         // Save a fresh copy for next time we're offline
         if (response && response.ok) {
