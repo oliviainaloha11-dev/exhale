@@ -17,7 +17,7 @@
    and change VERSION (e.g. "exhale-v2") so phones re-save.
    ========================================================= */
 
-const VERSION = "exhale-v4";
+const VERSION = "exhale-v5";
 
 // Every file the site needs, relative to this file
 const FILES = [

@@ -173,3 +173,22 @@ _Track: project development_
 - **Tested:**
   - All 13 pages at 360px and 1280px: 0 errors and no sideways scroll.
   - Screenshots were checked for the home page, the mind jar and the phone view.
+- **Follow-up fix (same day): the phone kept the old colors.**
+  - Cause: GitHub Pages sends `Cache-Control: max-age=600`. The app's offline code used plain `fetch()`, which reused the phone's saved copy for up to 10 minutes after an update.
+  - Fix: `sw.js` now fetches with `cache: "no-cache"` (always checks with the server) and installs with `cache: "reload"`. VERSION is now `exhale-v4`.
+  - Tested on a local server that copies GitHub's cache rule:
+    - Old code: a reopened page still showed the old colors ❌.
+    - New code: a reopened page showed the new colors ✅.
+    - Offline mode still works (6 pages checked).
+
+## © Maker credit + copyright (2026-11-28)
+_Track: project development_
+- **Why:** flyers and QR codes bring people to exhale, and the student wanted a visible link back to their studio, plus clear ownership of their work.
+- **Homepage:** "made by **Olivia** · Chill Nook Studio" above the heading. The studio name is a honey-colored link to https://chillnookstudio.github.io/.
+- **All 13 pages:** the footer now ends with "© 2026 Olivia · Chill Nook Studio. All rights reserved."
+- **LICENSE** added: all rights reserved. The Manrope font and count.js are listed as exceptions.
+- At the student's request, there's no "ask first / credit me" reuse note.
+- `sw.js` → `exhale-v5`.
+- **Tested** over a local server: home, About and breathing pages at 360px and 1280px. 0 errors, no sideways scroll.
+- **Pushed** with git from a fresh clone (no hand upload).
+

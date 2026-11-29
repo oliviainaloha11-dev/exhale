@@ -393,6 +393,7 @@ main {
 .site-footer a { color: var(--text-muted); text-decoration: none; }
 .site-footer a:hover { color: var(--cream-50); text-decoration: underline; }
 .site-footer p { margin: 0; }
+.site-footer .copyright { margin-top: var(--space-1); font-size: 0.8rem; }
 
 
 /* ---------- 6. HELPERS ---------- */

@@ -117,3 +117,21 @@
   font-size: 0.9rem;
   color: var(--text-faint);
 }
+
+/* Maker credit above the heading: links to the Chill Nook Studio homepage */
+.made-by {
+  margin: 0 0 var(--space-2);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+.made-by strong { color: var(--cream-50); font-weight: 700; }
+.made-by a {
+  color: var(--honey);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: rgba(232, 196, 143, 0.4);
+  text-underline-offset: 4px;
+}
+.made-by a:hover { text-decoration-color: var(--honey); }
